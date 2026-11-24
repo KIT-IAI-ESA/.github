@@ -12,4 +12,4 @@ Some of our tools are already open source in the [KIT-IAI](https://github.com/KI
 
 ### Contact
 
-For collaborations and joint projects, contact [Dr. Hüseyin Kemal Çakmak](https://www.iai.kit.edu/english/921_2140.php), head of the research group, or write to the team at [easimov@iai.kit.edu](mailto:easimov@iai.kit.edu).
+For collaborations and joint projects, contact [Dr. Hüseyin Kemâl Çakmak](https://www.iai.kit.edu/english/921_2140.php), head of the research group, or write to the team at [easimov@iai.kit.edu](mailto:easimov@iai.kit.edu).
