@@ -1,10 +1,6 @@
-<p>
-  <a href="https://www.iai.kit.edu/english/groups_4104.php"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/esa-dark.png"><img alt="ESA" src="assets/esa-light.png" height="44"></picture></a>
-</p>
-
 Research group at the [Institute for Automation and Applied Informatics (IAI)](https://www.iai.kit.edu/english/index.php) of the [Karlsruhe Institute of Technology (KIT)](https://www.kit.edu/english/).
 
-The research group “Energy System Analysis (ESA)” pursues an interdisciplinary approach to investigate the increasingly important interactions between energy systems (electricity, gas, heat) and the transport and building sectors at the various levels required for decentralized and changing local and global energy systems.
+The research group “[Energy System Analysis (ESA)](https://www.iai.kit.edu/english/groups_4104.php)” pursues an interdisciplinary approach to investigate the increasingly important interactions between energy systems (electricity, gas, heat) and the transport and building sectors at the various levels required for decentralized and changing local and global energy systems.
 
 For this purpose, the ESA research group is developing the software platform [eASiMOV](https://easimov.com) (energy System Analysis, Simulation, Modeling, Optimization and Visualization), which focuses, among other things, on the large-scale co-simulation of multimodal energy systems using distributed and parallel computing approaches. The focus is on developing software tools and models for the sector-coupled analysis of large electricity, gas and heat networks as well as buildings and transport, supported by commercial and open-source software. Current research topics include, among others, the automated generation of models based on open data, extending to digital twins of urban districts for sector-coupled co-simulation. The use of optimization methods, machine learning, data analysis and visualization supports us in analyzing and planning future multi-energy systems (MES).
 
